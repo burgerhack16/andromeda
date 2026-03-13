@@ -1,0 +1,80 @@
+plugins {
+	id 'fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	maven { url 'https://repo.hypixel.net/repository/Hypixel' }
+	maven { url 'https://jitpack.io' }
+	mavenCentral()
+}
+
+// Указываем кастомные папки исходников
+sourceSets {
+	main {
+		java {
+			// src/ — корень, тогда base.client.cmd будет правильным пакетом
+			srcDirs = ['src']
+		}
+		resources {
+			srcDirs = ['src/resources']
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Зависимости чита (из оригинала)
+	modImplementation include("net.hypixel:mod-api:1.0.1")
+	modImplementation include("com.github.JnCrMx:discord-game-sdk4j:v0.5.5")
+
+	// NanoVG
+	modApi include("org.lwjgl:lwjgl-nanovg:3.3.3")
+	modRuntimeOnly include("org.lwjgl:lwjgl-nanovg:3.3.3:natives-linux")
+	modRuntimeOnly include("org.lwjgl:lwjgl-nanovg:3.3.3:natives-linux-arm64")
+	modRuntimeOnly include("org.lwjgl:lwjgl-nanovg:3.3.3:natives-windows")
+	modRuntimeOnly include("org.lwjgl:lwjgl-nanovg:3.3.3:natives-windows-arm64")
+	modRuntimeOnly include("org.lwjgl:lwjgl-nanovg:3.3.3:natives-macos")
+	modRuntimeOnly include("org.lwjgl:lwjgl-nanovg:3.3.3:natives-macos-arm64")
+
+	// GraalVM Polyglot (если используется в чите)
+	modImplementation include('org.graalvm.polyglot:polyglot:23.1.0')
+}
+
+// Mixin конфиг — ищем в resources
+loom {
+	// Если есть access widener — раскомментируй и укажи путь
+	accessWidenerPath = file("src/resources/andromeda.accesswidener")
+}
+
+processResources {
+	inputs.property "version", project.version
+	filesMatching("fabric.mod.json") {
+		expand "version": inputs.properties.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = 'UTF-8'
+	// Убираем лишние предупреждения для декомпилированного кода
+	it.options.compilerArgs << '-Xlint:none'
+	it.options.compilerArgs << '-implicit:none'
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}

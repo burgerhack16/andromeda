@@ -1,0 +1,282 @@
+{
+  "dairpods": {
+    "sounds": [
+      "andromeda:dairpods"
+    ]
+  },
+  "eairpods": {
+    "sounds": [
+      "andromeda:eairpods"
+    ]
+  },
+  "dakrien": {
+    "sounds": [
+      "andromeda:dakrien"
+    ]
+  },
+  "eakrien": {
+    "sounds": [
+      "andromeda:eakrien"
+    ]
+  },
+  "dalarm": {
+    "sounds": [
+      "andromeda:dalarm"
+    ]
+  },
+  "ealarm": {
+    "sounds": [
+      "andromeda:ealarm"
+    ]
+  },
+  "daugustus": {
+    "sounds": [
+      "andromeda:daugustus"
+    ]
+  },
+  "eaugustus": {
+    "sounds": [
+      "andromeda:eaugustus"
+    ]
+  },
+  "dbaloon": {
+    "sounds": [
+      "andromeda:dbaloon"
+    ]
+  },
+  "ebaloon": {
+    "sounds": [
+      "andromeda:ebaloon"
+    ]
+  },
+  "dbaloonfast": {
+    "sounds": [
+      "andromeda:dbaloonfast"
+    ]
+  },
+  "ebaloonfast": {
+    "sounds": [
+      "andromeda:ebaloonfast"
+    ]
+  },
+  "dbasic": {
+    "sounds": [
+      "andromeda:dbasic"
+    ]
+  },
+  "ebasic": {
+    "sounds": [
+      "andromeda:ebasic"
+    ]
+  },
+  "dbreak": {
+    "sounds": [
+      "andromeda:dbreak"
+    ]
+  },
+  "ebreak": {
+    "sounds": [
+      "andromeda:ebreak"
+    ]
+  },
+  "dbubble": {
+    "sounds": [
+      "andromeda:dbubble"
+    ]
+  },
+  "ebubble": {
+    "sounds": [
+      "andromeda:ebubble"
+    ]
+  },
+  "ddiscord": {
+    "sounds": [
+      "andromeda:ddiscord"
+    ]
+  },
+  "ediscord": {
+    "sounds": [
+      "andromeda:ediscord"
+    ]
+  },
+  "dfrontiers": {
+    "sounds": [
+      "andromeda:dfrontiers"
+    ]
+  },
+  "efrontiers": {
+    "sounds": [
+      "andromeda:efrontiers"
+    ]
+  },
+  "dheavy": {
+    "sounds": [
+      "andromeda:dheavy"
+    ]
+  },
+  "eheavy": {
+    "sounds": [
+      "andromeda:eheavy"
+    ]
+  },
+  "disable": {
+    "sounds": [
+      "andromeda:disable"
+    ]
+  },
+  "enable": {
+    "sounds": [
+      "andromeda:enable"
+    ]
+  },
+  "dnursultan": {
+    "sounds": [
+      "andromeda:dnursultan"
+    ]
+  },
+  "enursultan": {
+    "sounds": [
+      "andromeda:enursultan"
+    ]
+  },
+  "dori": {
+    "sounds": [
+      "andromeda:dori"
+    ]
+  },
+  "eori": {
+    "sounds": [
+      "andromeda:eori"
+    ]
+  },
+  "dori2": {
+    "sounds": [
+      "andromeda:dori2"
+    ]
+  },
+  "eori2": {
+    "sounds": [
+      "andromeda:eori2"
+    ]
+  },
+  "dpiano": {
+    "sounds": [
+      "andromeda:dpiano"
+    ]
+  },
+  "epiano": {
+    "sounds": [
+      "andromeda:epiano"
+    ]
+  },
+  "dsigma": {
+    "sounds": [
+      "andromeda:dsigma"
+    ]
+  },
+  "esigma": {
+    "sounds": [
+      "andromeda:esigma"
+    ]
+  },
+  "dspeech": {
+    "sounds": [
+      "andromeda:dspeech"
+    ]
+  },
+  "espeech": {
+    "sounds": [
+      "andromeda:espeech"
+    ]
+  },
+  "dspeechecho": {
+    "sounds": [
+      "andromeda:dspeechecho"
+    ]
+  },
+  "espeechecho": {
+    "sounds": [
+      "andromeda:espeechecho"
+    ]
+  },
+  "dsweep": {
+    "sounds": [
+      "andromeda:dsweep"
+    ]
+  },
+  "esweep": {
+    "sounds": [
+      "andromeda:esweep"
+    ]
+  },
+  "dtone": {
+    "sounds": [
+      "andromeda:dtone"
+    ]
+  },
+  "etone": {
+    "sounds": [
+      "andromeda:etone"
+    ]
+  },
+  "dvega": {
+    "sounds": [
+      "andromeda:dvega"
+    ]
+  },
+  "evega": {
+    "sounds": [
+      "andromeda:evega"
+    ]
+  },
+  "dvl": {
+    "sounds": [
+      "andromeda:dvl"
+    ]
+  },
+  "evl": {
+    "sounds": [
+      "andromeda:evl"
+    ]
+  },
+  "dwood": {
+    "sounds": [
+      "andromeda:dwood"
+    ]
+  },
+  "ewood": {
+    "sounds": [
+      "andromeda:ewood"
+    ]
+  },
+  "dmouse": {
+    "sounds": [
+      "andromeda:dmouse"
+    ]
+  },
+  "emouse": {
+    "sounds": [
+      "andromeda:emouse"
+    ]
+  },
+  "dexecution": {
+    "sounds": [
+      "andromeda:dexecution"
+    ]
+  },
+  "eexecution": {
+    "sounds": [
+      "andromeda:eexecution"
+    ]
+  },
+  "skeet": {
+    "sounds": [
+      "andromeda:skeet"
+    ]
+  },
+  "neverlose": {
+    "sounds": [
+      "andromeda:neverlose"
+    ]
+  }
+}

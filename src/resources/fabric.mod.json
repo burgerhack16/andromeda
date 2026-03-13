@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "andromeda",
+	"version": "1.0.0",
+	"name": "andromeda",
+	"description": "Galaxy instance",
+	"authors": [
+		"Azarat"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"accessWidener": "andromeda.accesswidener",
+	"icon": "assets/andromeda/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"base.Andromeda"
+		],
+		"fabric-datagen": [
+			"base.AndromedaDataGenerator"
+		],
+		"client": [
+			"base.client.AndromedaClient"
+		]
+	},
+	"mixins": [
+		"andromeda.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.7",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

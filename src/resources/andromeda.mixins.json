@@ -1,0 +1,40 @@
+{
+  "required": true,
+  "priority": 900,
+  "package": "base.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "accessors.ServerboundMovePlayerPacketAccessor",
+    "accessors.ServerboundInteractPacketAccesor",
+    "ServerboundMovePlayerPacketMixin",
+    "ClientPacketListenerMixin",
+    "ConnectionMixin",
+    "EntityMixin",
+    "GameRendererMixin",
+    "GuiMixin",
+    "KeyboardHandlerMixin",
+    "KeyboardInputMixin",
+    "LivingEntityMixin",
+    "LivingEntityRendererMixin",
+    "LocalPlayerMixin",
+    "MainMixin",
+    "MinecraftMixin",
+    "WebBlockMixin",
+    "TickDynamicMixin",
+    "MixinMultiPlayerGameMode",
+    "ScreenEffectRendererMixin",
+    "FogRendererMixin",
+    "LightTextureMixin",
+    "DimensionSpecialEffectsMixin",
+    "ItemInHandRendererMixin",
+    "LevelRendererMixin",
+    "PlayerRendererMixin",
+    "CameraMixin",
+    "PlayerMixin"
+  ],
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "andromeda-refmap.json"
+}
